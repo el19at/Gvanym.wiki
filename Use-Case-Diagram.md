@@ -1,1 +1,1 @@
-![](https://github.com/el19at/Gvanym/blob/main/Wiki/UseCaseDiagram1.svg)
+![](https://github.com/el19at/Gvanym/blob/main/Wiki/UseCaseDiagram1.jpg)
